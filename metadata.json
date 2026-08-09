@@ -1,0 +1,6 @@
+{
+  "name": "Micro-Trainer",
+  "description": "A minimalist digital-journal platform generating 60-minute technical micro-courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
